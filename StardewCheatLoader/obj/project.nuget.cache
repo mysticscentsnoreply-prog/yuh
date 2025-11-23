@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "dgSpecHash": "WbvOrmkm1tQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Dawsons Laptop\\Desktop\\Stardew Valley Client V2\\StardewCheatLoader\\StardewCheatLoader.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\system.codedom\\8.0.0\\system.codedom.8.0.0.nupkg.sha512",
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\system.management\\8.0.0\\system.management.8.0.0.nupkg.sha512",
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\6.0.36\\microsoft.netcore.app.host.win-x64.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}

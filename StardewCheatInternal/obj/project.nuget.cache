@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "dgSpecHash": "xoordSsanMk=",
+  "success": false,
+  "projectFilePath": "C:\\Users\\Dawsons Laptop\\Desktop\\Stardew Valley Client V2\\StardewCheatInternal\\StardewCheatInternal.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\lib.harmony\\2.3.3\\lib.harmony.2.3.3.nupkg.sha512",
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\system.codedom\\8.0.0\\system.codedom.8.0.0.nupkg.sha512",
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\system.management\\8.0.0\\system.management.8.0.0.nupkg.sha512",
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\system.runtime.compilerservices.unsafe\\6.0.0\\system.runtime.compilerservices.unsafe.6.0.0.nupkg.sha512",
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\system.text.encodings.web\\6.0.0\\system.text.encodings.web.6.0.0.nupkg.sha512",
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\system.text.json\\6.0.9\\system.text.json.6.0.9.nupkg.sha512",
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\microsoft.netcore.app.ref\\6.0.36\\microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\6.0.36\\microsoft.windowsdesktop.app.ref.6.0.36.nupkg.sha512",
+    "C:\\Users\\Dawsons Laptop\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\6.0.36\\microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1102",
+      "level": "Error",
+      "message": "Unable to find package ImGui.NET with version (>= 1.95.0)\r\n  - Found 68 version(s) in nuget.org [ Nearest version: 1.91.6.1 ]\r\n  - Found 0 version(s) in Microsoft Visual Studio Offline Packages\r\n  - Found 0 version(s) in C:\\Program Files\\dotnet\\library-packs",
+      "projectPath": "C:\\Users\\Dawsons Laptop\\Desktop\\Stardew Valley Client V2\\StardewCheatInternal\\StardewCheatInternal.csproj",
+      "filePath": "C:\\Users\\Dawsons Laptop\\Desktop\\Stardew Valley Client V2\\StardewCheatInternal\\StardewCheatInternal.csproj",
+      "libraryId": "ImGui.NET",
+      "targetGraphs": [
+        "net6.0"
+      ]
+    }
+  ]
+}
